@@ -848,7 +848,7 @@
     }
 
     /* ----------------------------------------------------------------------
-       11. Back to Top Button
+       11. Back to Top Button & Naam Jaap Shortcut Visibility
        ---------------------------------------------------------------------- */
     const backBtn = document.getElementById('back-to-top');
     if (backBtn) {
@@ -858,5 +858,15 @@
         backBtn.addEventListener('click', () => {
             window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
         });
+    }
+
+    const jaapShortcut = document.getElementById('jaap-shortcut');
+    if (jaapShortcut && jaapWidget && 'IntersectionObserver' in window) {
+        const jaapObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                jaapShortcut.classList.toggle('is-hidden', entry.isIntersecting);
+            });
+        }, { threshold: 0.25 });
+        jaapObserver.observe(jaapWidget);
     }
 })();
