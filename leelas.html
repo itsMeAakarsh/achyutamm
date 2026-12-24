@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shri Krishna: 20 Divine Leelas</title>
+    <meta name="description" content="Read twenty cherished stories and divine leelas of Shri Krishna from Janmashtami and Gokul childhood to Kurukshetra and golden Dwarka, each with spiritual significance and moral lessons.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <p class="header-invocation">॥ श्री कृष्ण लीला ॥</p>
+        <h1>The Mystical Leelas (Divine Plays)</h1>
+        <p class="site-tagline">Profound philosophical lessons disguised as enchanting events.</p>
+        <div class="nav-wrapper">
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+            <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="leelas.html" class="active">Divine Leelas</a></li>
+                    <li><a href="radha-krishna.html">Radha Krishna</a></li>
+                    <li><a href="sayings.html">Wisdom &amp; Sayings</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="tanpura-toggle" class="audio-btn" aria-pressed="false" title="Toggle gentle ambient tanpura drone">
+                <span class="audio-dot" aria-hidden="true"></span>
+                <span class="audio-label">Tanpura</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="page-intro-banner">
+        <p class="sanskrit-banner">|| राधे राधे ||</p>
+        <p>Twenty timeless leelas drawn from the <em>Srimad Bhagavatam</em>, the <em>Mahabharata</em>, and honoured Braj devotional traditions. Bookmark your favourites to revisit anytime.</p>
+    </div>
+
+    <main id="main-content">
+        <section class="content-section">
+            <div class="container">
+                <!-- Era / Favourites Filter -->
+                <div class="filter-bar" data-filter-group="leelas" role="group" aria-label="Filter leelas by life phase">
+                    <button type="button" class="filter-btn active" data-filter="all">All 20 Leelas</button>
+                    <button type="button" class="filter-btn" data-filter="childhood">Childhood in Gokul</button>
+                    <button type="button" class="filter-btn" data-filter="vrindavan">Vrindavan Youth</button>
+                    <button type="button" class="filter-btn" data-filter="mathura">Mathura &amp; Pandavas</button>
+                    <button type="button" class="filter-btn" data-filter="gita-dwarka">Gita &amp; Dwarka</button>
+                    <button type="button" class="filter-btn" data-filter="favourites">★ Favourites<span id="fav-leela-count"></span></button>
+                </div>
+
+                <!-- Quick Jump Index -->
+                <nav class="leela-index" aria-label="Quick index of Krishna Leelas">
+                    <h3>Jump to a Sacred Story</h3>
+                    <ul class="leela-index-list">
+                        <li><a href="#janmashtami"><span class="leela-index-num">1.</span> Krishna Janmashtami</a></li>
+                        <li><a href="#putana"><span class="leela-index-num">2.</span> Putana Vadh</a></li>
+                        <li><a href="#shakatasura"><span class="leela-index-num">3.</span> Shakatasura Vadh</a></li>
+                        <li><a href="#trinavarta"><span class="leela-index-num">4.</span> Trinavarta Vadh</a></li>
+                        <li><a href="#makhan-chori"><span class="leela-index-num">5.</span> Makhan Chori</a></li>
+                        <li><a href="#damodar"><span class="leela-index-num">6.</span> Damodar Leela</a></li>
+                        <li><a href="#govardhan"><span class="leela-index-num">7.</span> Govardhan Leela</a></li>
+                        <li><a href="#kaliya"><span class="leela-index-num">8.</span> Kaliya Daman</a></li>
+                        <li><a href="#brahma-vimohana"><span class="leela-index-num">9.</span> Brahma Vimohana Leela</a></li>
+                        <li><a href="#rasa"><span class="leela-index-num">10.</span> Rasa Leela</a></li>
+                        <li><a href="#radha-krishna-leela"><span class="leela-index-num">11.</span> Radha &amp; Krishna’s Love</a></li>
+                        <li><a href="#sudama"><span class="leela-index-num">12.</span> Krishna and Sudama</a></li>
+                        <li><a href="#draupadi"><span class="leela-index-num">13.</span> Protection of Draupadi</a></li>
+                        <li><a href="#charioteer"><span class="leela-index-num">14.</span> Arjuna’s Charioteer</a></li>
+                        <li><a href="#gita-updesh"><span class="leela-index-num">15.</span> Bhagavad Gita Updesh</a></li>
+                        <li><a href="#vishwaroop"><span class="leela-index-num">16.</span> Vishwaroop Darshan</a></li>
+                        <li><a href="#gokul-mathura"><span class="leela-index-num">17.</span> Gokul to Mathura</a></li>
+                        <li><a href="#kansa-vadh"><span class="leela-index-num">18.</span> Kansa Vadh</a></li>
+                        <li><a href="#pandavas"><span class="leela-index-num">19.</span> Krishna and the Pandavas</a></li>
+                        <li><a href="#dwarka"><span class="leela-index-num">20.</span> Krishna’s Life in Dwarka</a></li>
+                    </ul>
+                </nav>
+
+                <div id="leelas-empty" class="empty-state">
+                    <p>You haven’t favourited any stories yet. Click “Favourite Story” on any leela to keep it in this quiet reading list.</p>
+                </div>
+
+                <!-- 1. Krishna Janmashtami -->
+                <article id="janmashtami" class="leela-detail-card reveal" data-era="childhood">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/janmashtami-birth.jpg" alt="Raja Ravi Varma painting of the birth of Shri Krishna in Mathura" loading="lazy">
+                            </div>
+                            <figcaption>Birth of Krishna — Raja Ravi Varma (1890)</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 01 · Childhood &amp; Advent</span>
+                                <button type="button" class="btn-small" data-fav-leela="janmashtami" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Krishna Janmashtami: The Divine Birth</h3>
+                            <p>At the darkest hour of the eighth day of Bhadrapada (Ashtami), beneath heavy monsoon clouds and locked iron chains, Shri Krishna appeared to Mother Devaki and Father Vasudeva inside King Kansa’s prison in Mathura.</p>
+                            <p>A celestial prophecy had warned Kansa that Devaki’s eighth child would end his cruel reign. Six infants had already been lost to fear and tyranny, yet on this sacred midnight, stillness filled the cell as the newborn radiated calm brilliance.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-janmashtami" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-janmashtami" class="leela-extended is-collapsed">
+                        <p>According to the <em>Srimad Bhagavatam</em> (Canto 10, Chapter 3), the Lord first manifested briefly in his four-armed form of Narayana so Devaki and Vasudeva could recognize the fulfillment of their ancient penance, then softly transformed into an ordinary newborn infant.</p>
+                        <p>Guided by divine inspiration, Vasudeva lifted the baby into a woven basket. Instantly the iron shackles slipped open, the guards fell into deep sleep, and the massive prison gates unlocked quietly on their own. Vasudeva stepped out into pouring rain while the great serpent Sheshnag rose behind him, spreading his hoods like a living umbrella.</p>
+                        <p>When Vasudeva reached the swollen Yamuna River, its rushing waters parted peacefully down to his knees until he crossed safely into Gokul. There, he exchanged newborn Krishna with Yogamaya, the infant daughter born to Yashoda and Nanda Baba, and returned silently to Mathura before dawn broke.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>That Krishna was born at midnight inside a prison symbolizes how divine light chooses to appear precisely in the darkest, most confined corners of human life — freeing the bound soul when hope feels smallest.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>No tyranny or darkness lasts forever. Trusting steadfastly in righteousness and stepping forward with faith — as Vasudeva walked into the storm — clears even impossible obstacles.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. Putana Vadh -->
+                <article id="putana" class="leela-detail-card reverse reveal" data-era="childhood">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/putana-vadh.jpg" alt="17th-century Bikaner painting of infant Krishna and Putana" loading="lazy">
+                            </div>
+                            <figcaption>Folio from a Bhagavata Purana series, Bikaner (c. 1610)</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 02 · Childhood in Gokul</span>
+                                <button type="button" class="btn-small" data-fav-leela="putana" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Putana Vadh: Mercy Even in Poison</h3>
+                            <p>Soon after Krishna’s arrival in Gokul, King Kansa dispatched the fierce witch-demoness Putana to destroy every newborn infant across the countryside. Disguising herself as a radiant, gentle woman adorned with lotus blossoms, she entered Nanda Baba’s home unchallenged.</p>
+                            <p>Approaching the sleeping infant, she lifted little Krishna onto her lap and offered him poisoned milk — yet the Lord closed his eyes calmly and transformed even this deadly deception into an act of boundless grace.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-putana" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-putana" class="leela-extended is-collapsed">
+                        <p>Suckling firmly, infant Krishna drew out not only the venom smeared upon her breast but her very life-force. Unable to endure the unbearable weight of his divinity, Putana shrieked, dropped her illusion, and collapsed upon the ground outside the village in her colossal true form.</p>
+                        <p>When the frightened mothers of Gokul rushed out, they were amazed to find their little Kanha playing fearlessly on the chest of the fallen giantess. Yashoda and Rohini immediately scooped him up, waving cow-tail fans and reciting Vedic prayers for his protection.</p>
+                        <p>Because Putana had approached Krishna wearing the guise of a nursing mother, the <em>Srimad Bhagavatam</em> (10.6) notes that the Lord granted her the spiritual position of a nursemaid in the divine realm. As her pyre burned, a sweet fragrance of aguru incense rose into the sky.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>Putana represents false sweetness — temptations and habits that look attractive on the outside yet carry poison within. Krishna’s calm eye-closing teaches that the Divine knows our inner truth beyond appearances.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>If God could grant redemption even to an enemy who merely <em>imitated</em> maternal care, how boundless must his mercy be toward anyone who approaches him with genuine sincerity?</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Shakatasura Vadh -->
+                <article id="shakatasura" class="leela-detail-card reveal" data-era="childhood">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/shakatasura-vadh.jpg" alt="Historical Bhagavata Purana painting of Krishna breaking the cart (Shakatasura)" loading="lazy">
+                            </div>
+                            <figcaption>Krishna Breaks the Cart — Bhagavata Purana folio (LACMA)</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 03 · Childhood in Gokul</span>
+                                <button type="button" class="btn-small" data-fav-leela="shakatasura" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Shakatasura Vadh: The Shattered Cart</h3>
+                            <p>On the joyful occasion of Krishna’s birth-star festival (Utthana), Mother Yashoda laid the sleepy baby on a soft bed beneath a sturdy wooden handcart heavy with clay pots of milk, yogurt, and ghee.</p>
+                            <p>Unseen by the celebrating villagers, a demon named Shakatasura entered the cart to crush the sleeping child — only to meet a gentle tap from one tiny pink foot.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-shakatasura" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-shakatasura" class="leela-extended is-collapsed">
+                        <p>As described in the <em>Srimad Bhagavatam</em> (10.7), when the infant awoke hungry and whimpered softly, he kicked his little foot playfully upward. That effortless touch shattered the massive wooden cart, scattering wheels, axles, and dairy pots across the courtyard while freeing the demon’s soul from his dark form.</p>
+                        <p>Hearing the thunderous crash, Nanda Baba, Yashoda, and the cowherds hurried over expecting disaster. Little children playing nearby insisted solemnly that baby Krishna had kicked the cart sky-high — yet the smiling elders chuckled fondly, unable to imagine that a three-month-old baby could possess such astonishing strength.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>The creaking, overloaded cart symbolizes the weight of stubborn habits, outdated anxieties, and stagnant ego we carry on our shoulders. One touch of sincere devotion can overturn burdens that felt immovable.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>True strength does not announce itself with shouting. The quietest inner grace often removes our heaviest obstacles effortlessly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. Trinavarta Vadh -->
+                <article id="trinavarta" class="leela-detail-card reverse reveal" data-era="childhood">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/trinavarta-vadh.jpg" alt="Traditional Indian painting of baby Krishna defeating the whirlwind demon Trinavarta" loading="lazy">
+                            </div>
+                            <figcaption>Krishna subdues the whirlwind demon Trinavarta</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 04 · Childhood in Gokul</span>
+                                <button type="button" class="btn-small" data-fav-leela="trinavarta" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Trinavarta Vadh: The Whirlwind Subdued</h3>
+                            <p>One bright morning, while Mother Yashoda held little Krishna on her lap, the child suddenly grew impossibly heavy — heavy as a mountain. Gently setting him on the courtyard floor, she stepped aside to fetch a cloth, when a violent dust storm darkened all of Gokul.</p>
+                            <p>The tempest was no ordinary wind: it was Trinavarta, a servant of Kansa transformed into a swirling tornado, snatching infant Krishna high above the treetops.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-trinavarta" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-trinavarta" class="leela-extended is-collapsed">
+                        <p>Blinded by blinding clouds of dust, the villagers searched frantically through every lane while Yashoda wept bitterly for her missing child. High in the turbulent sky, however, baby Krishna clung playfully around Trinavarta’s neck and steadily increased his weight — becoming the full gravity of the universe.</p>
+                        <p>Strangled by that calm, unbearable weight, the whirlwind demon lost all force and plummeted straight onto a rocky slab in Gokul, crashing to his end while infant Krishna sat smiling unharmed atop his fallen form. In awe and relief, the gopis lifted the laughing child straight back into Yashoda’s trembling arms.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>Trinavarta embodies the restless storm of worldly distraction and swirling thoughts (<em>rajas</em> and confusion) that sweeps the mind upward and blinds us from our true home. Steadfast remembrance anchors the soul.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>When life feels like a blinding storm of worry, become grounded and heavy with patience and faith rather than letting every gust carry your peace away.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Makhan Chori -->
+                <article id="makhan-chori" class="leela-detail-card reveal" data-era="childhood">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/makhan-chor-bronze.jpg" alt="Classical bronze sculpture of Makhan Chor Krishna holding butter" loading="lazy">
+                            </div>
+                            <figcaption>Krishna the Butter Thief — Vijayanagar bronze (c. 1450 CE)</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 05 · Childhood in Gokul</span>
+                                <button type="button" class="btn-small" data-fav-leela="makhan-chori" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Makhan Chori: The Playful Butter Thief</h3>
+                            <p>Of all childhood pastimes in Braj, none makes devotees smile more warmly than <em>Makhan Chori</em> — little Kanha stealing freshly churned white butter from the homes of the gopis, even though Nanda Baba’s own house overflowed with hundreds of thousands of cows.</p>
+                            <p>Leading his barefoot band of friends and mischievous monkeys, Krishna climbed atop his companions’ shoulders to reach pots hung high from rafters — stealing not for hunger, but to steal the hearts of those who loved him.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-makhan-chori" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-makhan-chori" class="leela-extended is-collapsed">
+                        <p>When a pot hung too high, Krishna balanced atop a turned-over wooden mortar and fed butter first to his laughing friends and even the neighborhood monkeys. If caught red-handed with white smears on his cheeks, he blinked his wide lotus eyes innocently and blamed the monkeys or claimed he was merely warming his cold fingers.</p>
+                        <p>The gopis walked straight to Mother Yashoda with mock complaints — yet every single one secretly hoped Kanha would raid her pantry first the very next morning. If a gopi hung her pots outside his reach just to tease him, the empty silence of her kitchen broke her heart far more than losing ten jars of butter.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>In devotional symbolism, churned white butter (<em>makhan</em>) represents the pure essence of the heart — freed from agitation and selfishness through the steady churning of remembrance. God longs for that pure essence alone.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Joyful affection transforms ordinary chores into celebration. Whatever we offer with love — even something simple — becomes priceless in divine eyes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. Damodar Leela -->
+                <article id="damodar" class="leela-detail-card reverse reveal" data-era="childhood">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/damodar-leela.jpg" alt="Traditional painting of Mother Yashoda tying young Krishna to a wooden mortar" loading="lazy">
+                            </div>
+                            <figcaption>Damodar Leela — temple relief sculpture of Mother Yashoda &amp; Kanha</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 06 · Childhood in Gokul</span>
+                                <button type="button" class="btn-small" data-fav-leela="damodar" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Damodar Leela: Bound by Love</h3>
+                            <p>One morning during the month of Kartik, Mother Yashoda was happily churning butter while singing songs about her son. When Krishna climbed onto her lap hungry and she set him down to save boiling milk on the stove, the playful child broke a butter pot in pretend annoyance and slipped outside to eat butter with the monkeys.</p>
+                            <p>Determined to teach her beloved toddler a gentle lesson, Yashoda picked up a soft rope to tie him briefly to the heavy wooden grinding mortar (<em>ukhal</em>).</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-damodar" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-damodar" class="leela-extended is-collapsed">
+                        <p>Again and again, the rope fell short by the width of just <strong>two fingers</strong>. Yashoda fetched every rope in the house and knotted them together, until the gopis stared in astonishment as even the longest coil ended exactly two fingers too short around one small child’s waist.</p>
+                        <p>Sweat glistened on Yashoda’s brow, and the jasmine blossoms slipped from her braided hair. Seeing his mother genuinely exhausted yet unwavering in tender devotion, the infinite Lord smiled softly and allowed himself to be tied — earning the cherished name <em>Damodara</em> (“bound around the waist with a rope”).</p>
+                        <p>Shortly afterward, dragging the heavy mortar between twin Arjuna trees, Krishna uprooted them gently, liberating Nalakuvara and Manigriva — two celestial sons of Kubera who had been cursed by Sage Narada to stand as trees until healed by the Lord’s touch.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>Devotional masters explain the mystery of the “two fingers” as two essential qualities needed to reach the Divine: the <em>devotee’s persistent effort</em> and <em>God’s responding grace</em>. Neither power nor intellect can bind the infinite — only pure love can.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Sincerity and loving persistence always outweigh pride and force. Even the smallest mistake can be transformed into grace when met with humble devotion.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. Govardhan Leela (Preserved & Expanded) -->
+                <article id="govardhan" class="leela-detail-card reveal" data-era="vrindavan">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/govardhan-dharan.jpg" alt="Traditional oil painting of young Shri Krishna lifting Govardhan Hill to shelter Vrindavan" loading="lazy">
+                            </div>
+                            <figcaption>Govardhan Dharan — sheltering Braj for seven days</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 07 · Vrindavan Youth</span>
+                                <button type="button" class="btn-small" data-fav-leela="govardhan" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Govardhan Leela: Shattering False Pride</h3>
+                            <p>When Krishna persuaded the villagers to worship Govardhan Hill instead of the rain god Indra, an enraged Indra unleashed a terrible storm. Krishna effortlessly lifted the massive hill on his little finger, holding it aloft for seven days and nights to shelter all the inhabitants of Vrindavan.</p>
+                            <p>This act established Krishna's supremacy and taught devotees to seek shelter in God alone.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-govardhan" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-govardhan" class="leela-extended is-collapsed">
+                        <p>Ordered by King Indra, all the dangerous clouds appeared above Vrindavana and began to pour water incessantly, with all their strength and power. There was constant lightning and thunder, blowing of severe wind, and incessant falling of rain. The rain seemed to fall like piercing sharp arrows.</p>
+                        <p>All the inhabitants of Vrindavana prayed to the Supreme Lord Krishna and took shelter at His lotus feet. Lord Krishna immediately picked up Govardhana Hill with one hand, and asked everyone to come under the umbrella of Govardhana Hill along with their properties and animals.</p>
+                        <p>For one week, they remained there without being affected by hunger, thirst or any other discomforts. Indra was astonished to see the little boy Krishna holding the Govardhana Hill on His little finger and protecting Vrindavana from the devastating rainfall.</p>
+                        <p>He immediately called for all the clouds and asked them to desist. The sky became completely cleared of all clouds and there was sunrise again, the strong wind stopped. All the inhabitants of Vrindavana came out and Krishna replaced the Govardhana Hill in its place. Afterward, Indra bowed humbly before Krishna in repentance, seeking forgiveness for his arrogance.</p>
+                        <figure class="leela-extra-img">
+                            <div class="temple-frame">
+                                <img src="assets/images/govardhan-kangra.jpg" alt="18th-century Kangra School painting of Krishna lifting Mount Govardhana" loading="lazy">
+                            </div>
+                            <figcaption>Kangra School painting, 18th century (Cleveland Museum of Art)</figcaption>
+                        </figure>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>Govardhan Puja honours gratitude toward living nature — the hills, forests, rivers, and cows that sustain life — while dismantling ego, even in heavenly beings like Indra.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Pride invites storms, while humility and grateful reverence earn steady shelter. When we trust wholeheartedly in dharma, we are never left unprotected.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. Kaliya Daman (Preserved & Refined) -->
+                <article id="kaliya" class="leela-detail-card reverse reveal" data-era="vrindavan">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/kaliya-daman.jpg" alt="Historic Indian miniature painting of Lord Krishna dancing on the head of Kaliya serpent" loading="lazy">
+                            </div>
+                            <figcaption>Kaliya Daman — Rajasthani miniature painting (c. 1640)</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 08 · Vrindavan Youth</span>
+                                <button type="button" class="btn-small" data-fav-leela="kaliya" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Kaliya Daman: Triumph Over Poison</h3>
+                            <p>The venomous serpent Kaliya had poisoned the Yamuna river, killing the wildlife. Krishna, as a young boy, fearlessly leaped into the water, subdued the serpent, and danced on its multiple heads, forcing it to leave the river and purify the water.</p>
+                            <p>This symbolizes the control of the ego and the purification of the mind from lust and anger.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-kaliya" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-kaliya" class="leela-extended is-collapsed">
+                        <p>Kaliya was the name of a poisonous Naga living in the Yamuna River, in Vrindavan. The water of the Yamuna for four leagues all around him boiled and bubbled with poison. No bird or beast could go near, and only one solitary Kadamba tree grew on the river bank.</p>
+                        <p>The proper home of Kāliya was Ramanaka Dwipa, but he had been driven away from there by fear of Garuda. Garuda had been cursed by a yogi dwelling at Vrindavan so that he could not come to Vrindavan without meeting his death. Therefore Kāliya chose Vrindavan as his residence, knowing it was the only place where Garuda could not come.</p>
+                        <p>Once Krishna and the herdboys were playing ball, and while playing Krishna climbed up the Kadamba tree overhanging the river bank. The ball fell into the river and Krishna jumped after it to sport in its waters. Enraged, the monster Kāliya rose up with his hoods vomiting poison and wrapped himself around Krishna’s body. Seeing Him apparently overcome, the cowherd boys, the Brajvasis, and even the cows and calves collapsed in overwhelming grief — for they had dedicated their lives, affection, and everything solely to Krishna.</p>
+                        <p>Soon Krishna showed He was unharmed: climbing effortlessly onto Kaliya’s hoods, He assumed the weight of the whole universe and danced in marvelous rhythms, crushing the serpent’s towering pride. When Kaliya faltered near death, his wives — the Nagapatnis — emerged with folded hands and prayed humbly for mercy.</p>
+                        <p>Moved by their faith, Krishna ceased His dance on condition that Kaliya leave the Yamuna immediately for Ramanaka Dwipa, assuring him that Garuda would never harm him once he beheld the Lord’s footprints upon Kaliya’s hoods. The river became sweet and pure once again.</p>
+                        <figure class="leela-extra-img">
+                            <div class="temple-frame">
+                                <img src="assets/images/kaliya-nagpatnis.jpg" alt="Historic painting of Kaliya's wives praying to Krishna for mercy" loading="lazy">
+                            </div>
+                            <figcaption>The Nagapatnis humbly bowing before Shri Krishna</figcaption>
+                        </figure>
+                        <div class="tradition-note">
+                            <strong>Scriptural &amp; Traditional Note:</strong> The main account of Kaliya Daman appears in the <em>Srimad Bhagavatam</em> (Canto 10, Chapters 16–17). Some later Puranic and devotional tellings also narrate a previous birth of Kaliya as the impatient sage Vedashira cursed by Sage Ashvashira, highlighting how arrogance binds the soul until divine grace cleanses it.
+                        </div>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>The poisoned Yamuna mirrors a heart clouded by anger, envy, and venom. As Kaliya’s wives prayed, even God’s discipline is an act of mercy that washes away impurities and restores harmony.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Conquer inner negativity firmly yet without hatred — and answer genuine repentance with mercy, just as Krishna spared Kaliya and blessed him with safety.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 9. Brahma Vimohana Leela -->
+                <article id="brahma-vimohana" class="leela-detail-card reveal" data-era="vrindavan">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/brahma-vimohana.jpg" alt="18th-century Basohli Pahari painting of Brahma hiding the cowherds and calves" loading="lazy">
+                            </div>
+                            <figcaption>Brahma Vimohana — Basohli School (Cleveland Museum of Art)</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 09 · Vrindavan Youth</span>
+                                <button type="button" class="btn-small" data-fav-leela="brahma-vimohana" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Brahma Vimohana Leela: The Creator Humbled</h3>
+                            <p>Watching young cowherd Krishna share half-eaten snacks laughingly with his village friends beside the Yamuna, four-headed Lord Brahma wondered quietly: “Can this simple barefoot boy truly be the Supreme Lord who creates universes?”</p>
+                            <p>Curiosity turning into subtle pride, Brahma hid all the calves and cowherd boys inside a misty mountain cave to test Krishna’s powers.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-brahma" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-brahma" class="leela-extended is-collapsed">
+                        <p>According to the <em>Srimad Bhagavatam</em> (10.13–14), Krishna understood Brahma’s playful delusion instantly. Without alarming a single mother in Vrindavan, he expanded himself seamlessly into the exact form, voice, footsteps, flute, and personality of every missing calf and every missing cowherd boy.</p>
+                        <p>For an entire year (which felt like a single blink in Brahma’s celestial realm), mothers poured even deeper tenderness over their children, never guessing they were embracing the Lord himself. When Brahma returned to check the cave and glanced back at Vrindavan, he beheld every single boy and calf transformed into radiant four-armed forms of Vishnu, worshipped by countless cosmic deities.</p>
+                        <p>Overwhelmed by awe and humility, the Creator fell flat upon the forest floor, washing Krishna’s lotus feet with joyful tears and offering the celebrated <em>Brahma Stuti</em> — praying that even in a future birth he might simply be born as a blade of grass in Vrindavan touched by the dust of devotees’ feet.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>Intellectual learning, status, and even cosmic authority cannot measure the Supreme with sceptical pride. God reveals himself not to tests of arrogance, but to heartfelt humility.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>True wisdom bows gently before mystery. Never underestimate the quiet holiness hidden within ordinary people and simple acts of love.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 10. Rasa Leela (Preserved & Expanded) -->
+                <article id="rasa" class="leela-detail-card reverse reveal" data-era="vrindavan">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/rasa-leela.jpg" alt="19th-century Jaipur painting of Radha and Krishna dancing the Rasa Leela with Gopis" loading="lazy">
+                            </div>
+                            <figcaption>Rasa Leela — Jaipur School, 19th century</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 10 · Vrindavan Youth</span>
+                                <button type="button" class="btn-small" data-fav-leela="rasa" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Rasa Leela: The Dance of Pure Love</h3>
+                            <p>The Rasa Leela is the celestial dance of Krishna with the Gopis on the banks of the Yamuna. Symbolically, this represents the individual soul's (Gopi) yearning for union with the Supreme Soul (Krishna).</p>
+                            <p>Every Gopi felt Krishna was dancing only with her, illustrating God's personal attention to every devotee.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-rasa" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-rasa" class="leela-extended is-collapsed">
+                        <p>On the luminous full-moon night of Sharad Purnima, fragrant jasmine petals covered the sandbanks of the Yamuna. When the soft call of Krishna’s flute floated across the quiet groves, the gopis left behind every domestic anxiety and hurried toward the river with pure longing — seeking only the joy of his presence.</p>
+                        <p>The word <em>“rasa”</em> literally signifies sweetness or spiritual essence. When subtle pride momentarily touched the gopis’ hearts, Krishna vanished briefly so they could feel the purifying depth of longing (<em>viraha</em>), then returned warmly, multiplying himself so each devotee beheld him dancing right between her hands.</p>
+                        <figure class="leela-extra-img">
+                            <div class="temple-frame">
+                                <img src="assets/images/rasa-leela-lacma.jpg" alt="Historic LACMA painting of Krishna's Dance of Delight (Rasa Lila)" loading="lazy">
+                            </div>
+                            <figcaption>Krishna’s Dance of Delight — Rasa Lila (LACMA)</figcaption>
+                        </figure>
+                        <div class="tradition-note">
+                            <strong>Folk &amp; Devotional Tradition (Gopeshwar Mahadev):</strong> Alongside the classical <em>Srimad Bhagavatam</em> account (Canto 10, Chapters 29–33), a beloved Braj tradition tells how Lord Shiva longed to witness the Rasa Leela from the Himalayas. Told that Krishna alone is the male principle in the Rasa and all participants enter in a humble feminine mood of devotion, Shiva happily bathed in the Yamuna, donned a gopi’s attire, and joined the sacred dance — forever honoured in Vrindavan as <em>Gopeshwar Mahadev</em>.
+                        </div>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>The circular dance reminds seekers that the Divine stands at the centre of every heart equally. None is closer or farther when approached with humility free from ego.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Selfless love never grows smaller when shared. Letting go of jealousy and possessiveness opens the door to genuine spiritual joy.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 11. Radha and Krishna's Divine Love -->
+                <article id="radha-krishna-leela" class="leela-detail-card reveal" data-era="vrindavan">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/radha-krishna-ravi.jpg" alt="Raja Ravi Varma painting of Radha and Krishna together" loading="lazy">
+                            </div>
+                            <figcaption>Radha Madhavam — Raja Ravi Varma</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 11 · Vrindavan Youth</span>
+                                <button type="button" class="btn-small" data-fav-leela="radha-krishna-leela" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Radha and Krishna’s Divine Love</h3>
+                            <p>Amidst the blossoming kadamba trees of Vrindavan and the peaceful hills of Barsana, the sacred bond of Shri Radha Rani and Shri Krishna shines as the highest symbol of <em>Prema</em> — selfless, unwavering devotion.</p>
+                            <p>To the saints of Braj, Radha and Krishna are not two separate beings: they are a single divine reality appearing as lover and beloved so the sweetness of devotion can be tasted in the world.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-rk" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                                <a href="radha-krishna.html" class="btn-small">Visit Radha-Krishna Page →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-rk" class="leela-extended is-collapsed">
+                        <p>When Krishna played his flute beside Bansivat, the entire forest stilled — deer paused grazing, birds hushed their songs, and the Yamuna slowed its current. Yet devotees sing that the true melody inside the flute was simply the name of <em>Radha</em>.</p>
+                        <p>When duty later called Krishna away from Vrindavan to Mathura and Dwarka, Radha Rani never complained or grew bitter. Her heart remained quietly absorbed in remembrance, revealing that genuine love transcends physical distance and seeks only the beloved’s peace.</p>
+                        <div class="tradition-note">
+                            <strong>Scriptural Note:</strong> Radha Rani’s divine stature is celebrated richly in the <em>Brahma Vaivarta Purana</em>, <em>Padma Purana</em>, Jayadeva’s <em>Gita Govinda</em>, and the poetry of Surdas, Mirabai, and Haridas. While the <em>Srimad Bhagavatam</em> does not state her name explicitly, traditional commentators honour her as the foremost devoted gopi of Vrindavan.
+                        </div>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>Radha represents the yearning individual soul purified into selfless grace (<em>Hladini Shakti</em>). Her devotion teaches that love free from self-interest is stronger than any ritual.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>True love does not demand ownership or control — it honours, cherishes, and remains faithful even in silence and distance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 12. Krishna and Sudama -->
+                <article id="sudama" class="leela-detail-card reverse reveal" data-era="gita-dwarka">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/krishna-sudama.jpg" alt="Traditional Indian painting of Krishna welcoming his friend Sudama in Dwarka" loading="lazy">
+                            </div>
+                            <figcaption>Krishna embracing his childhood friend Sudama</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 12 · Dwarka &amp; Friendship</span>
+                                <button type="button" class="btn-small" data-fav-leela="sudama" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Krishna and Sudama: The Unbroken Friendship</h3>
+                            <p>Years after studying together at Sage Sandipani’s humble gurukul, Krishna ruled the golden city of Dwarka while his gentle childhood friend Sudama lived in deep poverty, serene and uncomplaining in simple devotion.</p>
+                            <p>Urged gently by his wife Susheela merely to meet his old friend, Sudama walked barefoot toward Dwarka carrying a tiny cloth knot holding four handfuls of plain flattened rice (<em>poha</em>).</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-sudama" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-sudama" class="leela-extended is-collapsed">
+                        <p>When palace guards hesitated at the ragged Brahmin waiting outside, word reached Krishna’s ear: “A childhood friend named Sudama has come.” Instantly, the Lord of Dwarka sprang from his royal throne, rushed barefoot across the marble halls, and wrapped Sudama in a tight embrace soaked with tears of joy.</p>
+                        <p>Seating Sudama upon his own jeweled couch, Krishna washed his travel-worn feet personally with warm water, laughing fondly over their old gurukul memories. Embarrassed by how humble his gift seemed, Sudama tried to hide the little cloth bundle — until Krishna spotted it playfully, untied it eagerly, and savoured a handful of flattened rice as though it were heavenly nectar.</p>
+                        <p>So absorbed was Sudama in Krishna’s affection that he never once asked for money or help before heading home. Yet when he reached his village, his crumbling hut had blossomed quietly into a graceful dwelling filled with comfort — while Sudama himself remained thankful simply for the privilege of friendship with the Lord.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>Echoing Bhagavad Gita 9.26, Krishna measures an offering not by its market value, but by the humility and affection wrapped inside it.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>True friendship sees no divide between wealth and poverty. Stay humble in success, loyal to old friends, and grateful for simple kindness.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 13. Krishna and Draupadi -->
+                <article id="draupadi" class="leela-detail-card reveal" data-era="mathura">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/krishna-draupadi.jpg" alt="Raja Ravi Varma painting of Draupadi praying to Krishna during the assembly" loading="lazy">
+                            </div>
+                            <figcaption>Draupadi’s Prayer — Raja Ravi Varma</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 13 · Mahabharata</span>
+                                <button type="button" class="btn-small" data-fav-leela="draupadi" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Krishna and Draupadi: The Promise of Protection</h3>
+                            <p>When Draupadi once tore a strip from her fine silk saree without hesitating to bind Krishna’s bleeding finger, Krishna promised quietly that he would repay every single thread in her hour of deepest need.</p>
+                            <p>That solemn promise shone brilliantly years later inside the royal assembly hall of Hastinapura, when worldly silence failed her completely.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-draupadi" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-draupadi" class="leela-extended is-collapsed">
+                        <p>After Yudhishthira lost everything in the rigged game of dice, Draupadi stood alone amidst proud kings, learned elders, and her silent husbands while Dushasana attempted to humiliate her in public. At first she tried frantically to hold onto her garment with her own hands while pleading for justice.</p>
+                        <p>Realizing at last that no human authority could rescue her, Draupadi released her desperate grip, raised both arms completely upward, closed her eyes, and called out with total surrender: <em>“O Govinda! O Dwarkanath! Save me!”</em></p>
+                        <p>Miraculously, the cloth became endless — flowing in fresh layers of shimmering silk until Dushasana collapsed exhausted upon the marble floor. Her dignity stood untouched beneath divine shelter.</p>
+                        <div class="tradition-note">
+                            <strong>Textual Note:</strong> In the critical edition of the <em>Mahabharata</em>, the miraculous multiplication of Draupadi’s garment is attributed to dharma’s protection and Krishna’s unseen grace; popular devotional retellings highlight Draupadi’s explicit cry to Govinda and the silk bandage episode as cherished expressions of reciprocal bhakti.
+                        </div>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>When ego clings to its own partial strength, surrender remains incomplete. The instant Draupadi let go and trusted wholly in God, limitless grace filled the moment.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Never remain silent when dignity is wronged. Stand beside those in distress, and know that genuine trust in truth and compassion never goes unanswered.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 14. Krishna Becoming Arjuna's Charioteer -->
+                <article id="charioteer" class="leela-detail-card reverse reveal" data-era="gita-dwarka">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/gita-chariot.jpg" alt="Traditional Indian painting of Krishna serving as Arjuna's charioteer" loading="lazy">
+                            </div>
+                            <figcaption>Parthasarathi — the Divine Charioteer</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 14 · Kurukshetra</span>
+                                <button type="button" class="btn-small" data-fav-leela="charioteer" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Parthasarathi: Arjuna’s Humble Charioteer</h3>
+                            <p>Before the war at Kurukshetra, both Duryodhana and Arjuna travelled to Dwarka seeking Krishna’s support. While Krishna lay resting, Duryodhana chose the seat near his head and Arjuna stood humbly at his feet.</p>
+                            <p>Offered a choice between Krishna’s formidable armed Narayani Sena or Krishna himself unarmed as a peaceful guide, Arjuna unhesitatingly chose Krishna alone.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-charioteer" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-charioteer" class="leela-extended is-collapsed">
+                        <p>True to his vow not to lift a weapon, the sovereign Lord of Dwarka gladly took the dusty reins of Arjuna’s chariot as <em>Parthasarathi</em> — “Charioteer of Partha (Arjuna).” Throughout the eighteen-day conflict, he brushed down the four white horses each evening, tended their wounds with calm care, and steered Arjuna steadily through arrows and confusion.</p>
+                        <p>Duryodhana celebrated gaining a mighty army, yet missed the greater truth: where wisdom and dharma sit holding the reins, victory belongs not to brute numbers, but to right alignment.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>In the famous metaphor of the Katha Upanishad and the Gita, our body is the chariot, the senses are the horses, and the intellect is the charioteer. Placing God at the reins brings steady direction through every storm.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Choose wisdom and character over quantity and pride. True leadership is never afraid to serve humbly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 15. Bhagavad Gita Updesh -->
+                <article id="gita-updesh" class="leela-detail-card reveal" data-era="gita-dwarka">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/krishna-arjuna-gita.jpg" alt="Painting of the dialogue between Krishna and Arjuna on the battlefield of Kurukshetra" loading="lazy">
+                            </div>
+                            <figcaption>The dialogue of the Bhagavad Gita at Kurukshetra</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 15 · Kurukshetra</span>
+                                <button type="button" class="btn-small" data-fav-leela="gita-updesh" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Bhagavad Gita Updesh: The Song Celestial</h3>
+                            <p>Standing between two vast armies at Kurukshetra, Arjuna beheld revered teachers, elders, and beloved cousins arrayed on both sides. Overwhelmed by sorrow and moral paralysis, his bow Gandiva slipped from his hands as he sank onto the chariot floor.</p>
+                            <p>Speaking with gentle firmness and boundless compassion, Shri Krishna delivered the 700-verse dialogue known forever as the <em>Bhagavad Gita</em>.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-gita" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                                <a href="sayings.html" class="btn-small">Read 20 Gita Shlokas →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-gita" class="leela-extended is-collapsed">
+                        <p>Across eighteen chapters, Krishna addressed every layer of human struggle. He taught Arjuna first about the eternal nature of the soul (<em>Atman</em>), then unfolded <em>Karma Yoga</em> (selfless action without clinging to results), <em>Jnana Yoga</em> (clear discernment), <em>Dhyana Yoga</em> (mastering the restless mind), and <em>Bhakti Yoga</em> (loving devotion and steady surrender).</p>
+                        <p>Importantly, Krishna did not coerce Arjuna into blind obedience. After laying open every path clearly, he closed with remarkable dignity (18.63): <em>“Reflect deeply upon all this, and then do as you choose.”</em> Free of despair, Arjuna rose with steady clarity and fulfilled his duty.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>The battlefield of Kurukshetra mirrors our own inner conflicts between conscience and comfort, clarity and attachment. The Gita offers practical harmony between active duty and inner peace.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Do not run away from difficult responsibilities. Pause, seek timeless wisdom, act cleanly without anxious clinging, and keep your heart rooted in devotion.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 16. Vishwaroop Darshan -->
+                <article id="vishwaroop" class="leela-detail-card reverse reveal" data-era="gita-dwarka">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/vishwaroop-darshan.jpg" alt="Historic gouache and gold painting of Vishvarupa, the cosmic form of Krishna" loading="lazy">
+                            </div>
+                            <figcaption>Vishvarupa: The Cosmic Form of Krishna (Brooklyn Museum)</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 16 · Kurukshetra</span>
+                                <button type="button" class="btn-small" data-fav-leela="vishwaroop" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Vishwaroop Darshan: The Cosmic Form</h3>
+                            <p>Deeply moved by Krishna’s teachings in Chapter 11 of the Bhagavad Gita, Arjuna requested humbly to behold Krishna’s universal reality. Since ordinary eyes cannot bear infinite brilliance, Krishna lovingly bestowed divine sight (<em>divya chakshu</em>) upon him.</p>
+                            <p>In one breathtaking moment, the cosmos unveiled itself within Krishna’s body — suns, galaxies, oceans, time itself, creation and dissolution moving in harmonious majesty.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-vishwaroop" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-vishwaroop" class="leela-extended is-collapsed">
+                        <p>Arjuna described the splendour as brighter than a thousand suns rising together across the sky. Trembling with humility, he beheld all beings, sages, and realms held inside the boundless expanse of the Divine, and begged forgiveness for every careless word spoken previously when he knew Krishna merely as his playful friend.</p>
+                        <p>Moved by Arjuna’s awe and gentle plea, Shri Krishna warmly withdrew the overwhelming cosmic vision and resumed his calm, smiling four-armed form — and then his familiar two-armed human shape — reassuring his friend that pure, loving devotion reaches what even vast austerities cannot grasp.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>The entire universe lives and breathes inside the Divine rather than apart from it. Seeing that oneness dissolves pettiness, fear, and artificial division.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Remember how vast reality truly is — and yet how gently the Infinite chooses to smile beside us as a trusted friend when approached with humility.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 17. Gokul to Mathura -->
+                <article id="gokul-mathura" class="leela-detail-card reveal" data-era="mathura">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/gokul-to-mathura.jpg" alt="Traditional Indian painting of Krishna and Balarama riding in Akrura's chariot toward Mathura" loading="lazy">
+                            </div>
+                            <figcaption>Akrura driving Krishna and Balarama from Vrindavan to Mathura</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 17 · Departure from Braj</span>
+                                <button type="button" class="btn-small" data-fav-leela="gokul-mathura" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>From Gokul &amp; Vrindavan to Mathura</h3>
+                            <p>Growing fearful of Krishna’s fame, King Kansa dispatched the gentle devotee Akrura to Vrindavan with an invitation to a grand wrestling festival in Mathura — secretly plotting to end Krishna and Balarama’s lives.</p>
+                            <p>When dawn arrived and the brothers climbed onto Akrura’s chariot, the entire village of Braj stood silently weeping beside the dusty road.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-mathura" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-mathura" class="leela-extended is-collapsed">
+                        <p>Mother Yashoda, Nanda Baba, the cowherd friends, and the gopis clung gently to the chariot wheels, begging Krishna to look back just once and promising not to let go of the sun that lit their village. Krishna comforted them tenderly with quiet promises that his affection would never leave their hearts.</p>
+                        <p>Along the banks of the Yamuna, Akrura paused for his midday bath and dipped beneath the ripples — only to behold in silent wonder the radiant vision of Krishna and Balarama resting peacefully as Narayana and Sheshnag beneath the water too, teaching him that the Lord dwells everywhere at once.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>The farewell marks the turning point between blissful childhood play (<em>Vrindavan</em>) and mature duty for the welfare of the world (<em>Mathura &amp; Dwarka</em>). Love deepens even through parting.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Growing up often requires leaving behind comfort to answer a larger responsibility — yet the tenderness we carry from home strengthens every step ahead.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 18. Kansa Vadh -->
+                <article id="kansa-vadh" class="leela-detail-card reverse reveal" data-era="mathura">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/kansa-vadh.jpg" alt="Pahari miniature painting of Krishna defeating King Kansa" loading="lazy">
+                            </div>
+                            <figcaption>Krishna ends Kansa’s tyranny — Chamba school (Bhuri Singh Museum)</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 18 · Mathura</span>
+                                <button type="button" class="btn-small" data-fav-leela="kansa-vadh" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Kansa Vadh: The End of Tyranny</h3>
+                            <p>Entering Mathura with calm dignity, young Krishna and Balarama walked fearlessly through Kansa’s arena despite every trap laid against them — first calming the maddened elephant Kuvalayapida, then defeating the mighty royal wrestlers Chanura and Mushtika.</p>
+                            <p>When a furious Kansa ordered his guards to arrest Nanda Baba and harm Vasudeva and Devaki, Krishna leaped effortlessly up to the high royal dais.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-kansa" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-kansa" class="leela-extended is-collapsed">
+                        <p>Pulling Kansa down from his proud seat, Krishna swiftly brought an end to the ruler who had terrorized Mathura for years in obsessive fear of his own prophecy. Yet Krishna did not claim the empty crown for himself.</p>
+                        <p>First he walked quietly to the prison cell, bowed humbly to touch the feet of his imprisoned parents Devaki and Vasudeva, and broke open their chains. Next he restored the righteous elderly king Ugrasena (Kansa’s own father) to the throne, proving that his triumph was solely for justice and peace — never personal ambition.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>Kansa represents constant fear-driven control and unrestrained ego. Ironically, by thinking ceaselessly of Krishna — even through fear — Kansa’s mind became fixed on him until liberation ended the cycle.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Stand courageously against cruelty, liberate the oppressed, and remain humble in victory by refusing to hoard power for yourself.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 19. Krishna and the Pandavas -->
+                <article id="pandavas" class="leela-detail-card reveal" data-era="mathura">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/krishna-pandavas.jpg" alt="18th-century Pahari painting of Krishna talking with Yudhishthira and his Pandava brothers" loading="lazy">
+                            </div>
+                            <figcaption>Krishna conversing with Yudhishthira and the Pandavas (Guler, c. 1750)</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 19 · Hastinapura &amp; Indraprastha</span>
+                                <button type="button" class="btn-small" data-fav-leela="pandavas" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Krishna and the Pandavas: Steadfast Ally of Dharma</h3>
+                            <p>From the moment the Pandava brothers emerged alive from the wax palace fire to the rebuilding of Indraprastha and the trials of thirteen years in exile, Shri Krishna stood calmly beside them as cousin, counsellor, and faithful friend.</p>
+                            <p>During Yudhishthira’s grand Rajasuya sacrifice, when honoured as the foremost guest (<em>agrapuja</em>), Krishna smiled gently and quietly took on the humble task of washing the feet of visiting sages.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-pandavas" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-pandavas" class="leela-extended is-collapsed">
+                        <p>Before war became unavoidable, Krishna personally travelled to Hastinapura as a messenger of peace (<em>Shanti Doot</em>), asking Duryodhana humbly for just five tiny villages for the Pandavas so bloodshed could be prevented. Even when pride rejected peace, Krishna ensured every effort for reconciliation had been exhausted truthfully.</p>
+                        <p>Whether encouraging weary hearts in the forest, guiding Arjuna to steadiness, or comforting Queen Kunti after tragic loss, Krishna never once abandoned those walking the steep path of righteousness.</p>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>The Pandavas symbolize human virtues striving sincerely in a flawed world, while Krishna is the calm inner compass reminding dharma to remain humble, truthful, and fearless.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Always pursue peace before conflict, serve humbly even when honoured, and stay loyal to truthful friends through both exile and victory.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 20. Krishna's Life in Dwarka -->
+                <article id="dwarka" class="leela-detail-card reverse reveal" data-era="gita-dwarka">
+                    <div class="leela-top-grid">
+                        <figure class="leela-media">
+                            <div class="temple-frame">
+                                <img src="assets/images/dwarka-city.jpg" alt="Traditional Indian artwork depicting the sacred coastal city of Dwarka" loading="lazy">
+                            </div>
+                            <figcaption>Golden Dwarka — Kingdom beside the western sea</figcaption>
+                        </figure>
+                        <div class="leela-summary">
+                            <div class="leela-meta">
+                                <span class="leela-number-tag">Leela 20 · Golden Dwarka</span>
+                                <button type="button" class="btn-small" data-fav-leela="dwarka" aria-pressed="false">☆ Favourite Story</button>
+                            </div>
+                            <h3>Krishna’s Life in Dwarka: Dharma in Royal Grace</h3>
+                            <p>To spare the citizens of Mathura from repeated invasions by Jarasandha, Krishna peacefully founded a radiant island kingdom on the western shore of Gujarat — <em>Dwarka</em>, “the City of Many Gates.”</p>
+                            <p>There, as a devoted householder, humble statesman, loving husband to Rukmini and Satyabhama, and caring grandfather, he modelled how to carry inner stillness right inside the busiest responsibilities of royal life.</p>
+                            <div class="leela-actions">
+                                <button type="button" class="btn-outline" data-toggle-story="ext-dwarka" aria-expanded="false">Read Full Story &amp; Meaning</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="ext-dwarka" class="leela-extended is-collapsed">
+                        <p>Life in Dwarka unfolded with peaceful rhythm: each morning Krishna rose before sunrise to meditate quietly upon dharma, met elders and citizens with fairness inside the Sudharma assembly hall, welcomed guests like Sudama with simple warmth, and tended lovingly to family duties without clinging to vanity.</p>
+                        <p>When Sage Narada once visited Dwarka curious to see how one person managed so many households, palaces, and civic duties without agitation, he found Krishna calm, attentive, and wholly present in every home — illustrating the serene balance of a true karma yogi living in the world yet untouched by restlessness.</p>
+                        <figure class="leela-extra-img">
+                            <div class="temple-frame">
+                                <img src="assets/images/dwarkadhish-temple.jpg" alt="Shri Dwarkadhish Temple in Dwarka, Gujarat" loading="lazy">
+                            </div>
+                            <figcaption>Shri Dwarkadhish Temple, Dwarka, Gujarat</figcaption>
+                        </figure>
+                        <div class="leela-insights">
+                            <div class="insight-box">
+                                <h4>Spiritual Significance</h4>
+                                <p>Dwarka reveals that spirituality does not require abandoning family or civic duty. True renunciation is keeping the heart calm, generous, and unattached amidst abundance and leadership.</p>
+                            </div>
+                            <div class="insight-box">
+                                <h4>Moral &amp; Lesson</h4>
+                                <p>Live every role — friend, parent, leader, citizen — with full attention, daily stillness, and fairness toward all.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-mantra">॥ श्री कृष्ण शरणं मम ॥</p>
+        <p class="footer-blessing">“Reading the leelas of Shri Krishna quietly softens the heart and awakens remembrance of the grace surrounding us.”</p>
+        <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="leelas.html">Divine Leelas</a></li>
+            <li><a href="radha-krishna.html">Radha Krishna</a></li>
+            <li><a href="sayings.html">Wisdom &amp; Sayings</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+        <div class="footer-credit">
+            <p>With love by Aakarsh, RADHE RADHE</p>
+            <p class="footer-subcredit">Historical paintings sourced from public-domain museum collections (Wikimedia Commons).</p>
+        </div>
+    </footer>
+
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top">↑</button>
+    <script src="script.js"></script>
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

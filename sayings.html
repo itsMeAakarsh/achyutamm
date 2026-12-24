@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhagavad Gita: Wisdom and Sayings of Shri Krishna</title>
+    <meta name="description" content="Study 20 authentic Bhagavad Gita shlokas with Sanskrit Devanagari, accurate chapter and verse numbers, transliteration, Hindi and English meanings, explanations, and daily life application.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <p class="header-invocation">॥ श्रीमद्भगवद्गीता ॥</p>
+        <h1>Bhagavad Gita: Wisdom and Sayings</h1>
+        <p class="site-tagline">The conversation between Krishna and Arjuna, the ultimate source of spiritual guidance.</p>
+        <div class="nav-wrapper">
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+            <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="leelas.html">Divine Leelas</a></li>
+                    <li><a href="radha-krishna.html">Radha Krishna</a></li>
+                    <li><a href="sayings.html" class="active">Wisdom &amp; Sayings</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="tanpura-toggle" class="audio-btn" aria-pressed="false" title="Toggle gentle ambient tanpura drone">
+                <span class="audio-dot" aria-hidden="true"></span>
+                <span class="audio-label">Tanpura</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="page-intro-banner">
+        <p class="sanskrit-banner">॥ योगस्थः कुरु कर्माणि ॥</p>
+        <p>Twenty verified verses from the Bhagavad Gita — with Sanskrit text in Devanagari, transliteration, Hindi and English meanings, and practical guidance for daily living.</p>
+    </div>
+
+    <main id="main-content">
+        <!-- Featured Shloka of the Day -->
+        <section class="content-section cream-bg reveal" aria-labelledby="shloka-featured-heading">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-kicker">Daily Contemplation</span>
+                    <h2 id="shloka-featured-heading">Shloka of the Day</h2>
+                    <div class="ornament-divider" aria-hidden="true">ॐ श्री परमात्मने नमः</div>
+                </div>
+
+                <article id="daily-shloka-box" class="featured-shloka">
+                    <span class="shloka-badge">Featured Verse</span>
+                    <p class="shloka-sanskrit" data-shloka="sanskrit">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।<br>मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥</p>
+                    <p class="shloka-translit" data-shloka="translit">Karmanye vādhikāraste mā phaleṣu kadācana |<br>Mā karma-phala-hetur bhūr mā te saṅgo ’stvakarmaṇi ||</p>
+                    <p class="shloka-ref" data-shloka="ref">— Bhagavad Gita 2.47</p>
+                    <div class="shloka-meaning-block">
+                        <p><strong>Hindi:</strong> <span data-shloka="hindi">तुम्हारा अधिकार केवल अपने कर्म करने में है, उसके फलों में कभी नहीं। तुम कर्मफल की कामना से कर्म मत करो, और न ही अकर्मण्यता (कर्म न करने) में तुम्हारी आसक्ति हो।</span></p>
+                        <p><strong>English:</strong> <span data-shloka="english">You have a right to perform your prescribed duties alone, never to the fruits of your actions. Never let the fruits be your motive, nor be attached to inaction.</span></p>
+                    </div>
+                    <div class="shloka-actions">
+                        <button type="button" class="btn-small" data-action="copy-daily-shloka">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-action="next-daily-shloka">Next Featured Verse</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 20 Core Shlokas Section -->
+        <section class="content-section">
+            <div class="container-narrow" style="max-width: 920px;">
+                <div class="section-heading">
+                    <span class="section-kicker">Key Principles of the Gita</span>
+                    <h2>Twenty Timeless Shlokas</h2>
+                    <div class="ornament-divider" aria-hidden="true">❖</div>
+                </div>
+
+                <!-- Topic Filter Bar -->
+                <div class="filter-bar" data-filter-group="gita" role="group" aria-label="Filter shlokas by teaching">
+                    <button type="button" class="filter-btn active" data-filter="all">All 20 Shlokas</button>
+                    <button type="button" class="filter-btn" data-filter="karma">Karma Yoga</button>
+                    <button type="button" class="filter-btn" data-filter="soul">Immortal Soul</button>
+                    <button type="button" class="filter-btn" data-filter="jnana">Jnana &amp; Mind</button>
+                    <button type="button" class="filter-btn" data-filter="dharma">Dharma</button>
+                    <button type="button" class="filter-btn" data-filter="equality">Equality &amp; Compassion</button>
+                    <button type="button" class="filter-btn" data-filter="bhakti">Bhakti &amp; Surrender</button>
+                    <button type="button" class="filter-btn" data-filter="saved">★ Saved</button>
+                </div>
+
+                <div id="gita-empty" class="empty-state">
+                    <p>No saved shlokas yet. Click “Save Shloka” on any verse below to keep it handy for daily reflection.</p>
+                </div>
+
+                <!-- 1. BG 2.47 (Preserved & Expanded) -->
+                <article id="bg-2-47" class="wisdom-card reveal" data-topic="karma">
+                    <div class="wisdom-card-header">
+                        <h3>1. Karma Yoga: Selfless Action</h3>
+                        <span class="wisdom-topic">Karma Yoga</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।<br>मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥</p>
+                        <p class="translit-line">Karmanye vādhikāraste mā phaleṣu kadācana |<br>Mā karma-phala-hetur bhūr mā te saṅgo ’stvakarmaṇi ||</p>
+                        <footer>— Chapter 2, Verse 47</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">तुम्हारा अधिकार केवल अपने कर्तव्य-कर्म करने में है, उसके फल पर कभी नहीं। इसलिए फल की कामना को कर्म का कारण मत बनाओ, और न ही कर्म छोड़ने (आलस्य) में मन लगाओ।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">You have a right to perform your duty alone, never to the fruits of action. Never let results be your sole motive, nor cling to inaction.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> This cornerstone of Krishna’s teachings frees us from anxious obsession with outcomes. By acting faithfully according to Dharma and dedicating results to the Divine, effort becomes serene rather than exhausting.</p>
+                        <p><strong>Daily Application:</strong> Give your complete care to your studies, work, or kindness today, then release the worry over praise, immediate recognition, or outcomes beyond your control.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-2-47">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-2-47" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 2. BG 2.23 (Preserved & Expanded) -->
+                <article id="bg-2-23" class="wisdom-card reveal" data-topic="soul">
+                    <div class="wisdom-card-header">
+                        <h3>2. The Immortal Soul (Atman)</h3>
+                        <span class="wisdom-topic">Immortal Soul</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः।<br>न चैनं क्लेदयन्त्यापो न शोषयति मारुतः॥</p>
+                        <p class="translit-line">Nainaṁ chindanti śastrāṇi nainaṁ dahati pāvakaḥ |<br>Na cainaṁ kledayanty āpo na śoṣayati mārutaḥ ||</p>
+                        <footer>— Chapter 2, Verse 23</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">इस आत्मा को शस्त्र काट नहीं सकते, अग्नि जला नहीं सकती, जल भिगो नहीं सकता और वायु सुखा नहीं सकती।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Weapons cannot cut this soul, fire cannot burn it, water cannot wet it, and wind cannot wither it.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> The physical body is temporary, yet our innermost conscious self is untouched by decay. Understanding this steadies the heart against despair and dispels paralyzing fear.</p>
+                        <p><strong>Daily Application:</strong> In moments of grief or insecurity, remember that outward losses cannot destroy the enduring core of peace within you.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-2-23">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-2-23" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 3. BG 2.13 -->
+                <article id="bg-2-13" class="wisdom-card reveal" data-topic="soul">
+                    <div class="wisdom-card-header">
+                        <h3>3. Continuity Through Change</h3>
+                        <span class="wisdom-topic">Immortal Soul</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा।<br>तथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति॥</p>
+                        <p class="translit-line">Dehino ’smin yathā dehe kaumāraṁ yauvanaṁ jarā |<br>Tathā dehāntara-prāptir dhīras tatra na muhyati ||</p>
+                        <footer>— Chapter 2, Verse 13</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">जिस प्रकार इस शरीर में जीवात्मा को बाल्यावस्था, युवावस्था और वृद्धावस्था मिलती हैं, उसी प्रकार मृत्यु के बाद दूसरा शरीर प्राप्त होता है; धीर पुरुष इससे विचलित नहीं होते।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Just as the embodied soul passes through childhood, youth, and old age in this body, it similarly moves to another body. The wise are not bewildered by this.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Change is the natural rhythm of life. The same silent witness that lived inside your childhood continues steady today.</p>
+                        <p><strong>Daily Application:</strong> Meet life’s transitions — graduation, aging, new chapters, or farewells — with gratitude rather than panic.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-2-13">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-2-13" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 4. BG 2.20 -->
+                <article id="bg-2-20" class="wisdom-card reveal" data-topic="soul">
+                    <div class="wisdom-card-header">
+                        <h3>4. Unborn and Eternal</h3>
+                        <span class="wisdom-topic">Immortal Soul</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">न जायते म्रियते वा कदाचिन्<br>नायं भूत्वा भविता वा न भूयः।<br>अजो नित्यः शाश्वतोऽयं पुराणो<br>न हन्यते हन्यमाने शरीरे॥</p>
+                        <p class="translit-line">Na jāyate mriyate vā kadācin nāyaṁ bhūtvā bhavitā vā na bhūyaḥ |<br>Ajo nityaḥ śāśvato ’yaṁ purāṇo na hanyate hanyamāne śarīre ||</p>
+                        <footer>— Chapter 2, Verse 20</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">यह आत्मा न कभी जन्म लेती है और न कभी मरती है। यह अजन्मा, नित्य, शाश्वत और पुरातन है; शरीर के नष्ट होने पर भी यह नष्ट नहीं होती।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">The soul is never born and never dies; unborn, eternal, everlasting, and ancient, it is not slain when the body is slain.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Rooted in the Upanishadic heritage, this verse reminds seekers of the timeless dignity dwelling equally within every living being.</p>
+                        <p><strong>Daily Application:</strong> Pause before judging yourself or another solely by temporary circumstances; honour the eternal spirit beneath outward appearances.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-2-20">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-2-20" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 5. BG 2.22 -->
+                <article id="bg-2-22" class="wisdom-card reveal" data-topic="soul">
+                    <div class="wisdom-card-header">
+                        <h3>5. Shedding Worn Garments</h3>
+                        <span class="wisdom-topic">Immortal Soul</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">वासांसि जीर्णानि यथा विहाय<br>नवानि गृह्णाति नरोऽपराणि।<br>तथा शरीराणि विहाय जीर्णा-<br>न्यन्यानि संयाति नवानि देही॥</p>
+                        <p class="translit-line">Vāsāṁsi jīrṇāni yathā vihāya navāni gṛhṇāti naro ’parāṇi |<br>Tathā śarīrāṇi vihāya jīrṇāny anyāni saṁyāti navāni dehī ||</p>
+                        <footer>— Chapter 2, Verse 22</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">जैसे मनुष्य पुराने वस्त्र त्यागकर नए वस्त्र धारण करता है, वैसे ही आत्मा पुराने शरीर को त्यागकर नए शरीर को स्वीकार करती है।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Just as a person casts off worn-out garments and puts on new ones, so the embodied soul sheds worn-out bodies and enters new ones.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Krishna softens grief with a familiar household image — comparing mortality to changing clothes at the end of a long day.</p>
+                        <p><strong>Daily Application:</strong> Hold possessions, roles, and seasons gently; value character and love, which travel deeper than outward forms.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-2-22">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-2-22" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 6. BG 2.48 -->
+                <article id="bg-2-48" class="wisdom-card reveal" data-topic="karma">
+                    <div class="wisdom-card-header">
+                        <h3>6. Equanimity Is Yoga</h3>
+                        <span class="wisdom-topic">Karma Yoga</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय।<br>सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते॥</p>
+                        <p class="translit-line">Yoga-sthaḥ kuru karmāṇi saṅgaṁ tyaktvā dhanañjaya |<br>Siddhy-asiddhyoḥ samo bhūtvā samatvaṁ yoga ucyate ||</p>
+                        <footer>— Chapter 2, Verse 48</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">हे अर्जुन! आसक्ति को त्यागकर और सफलता-असफलता में समान रहते हुए योग में स्थित होकर अपने कर्म करो। मन की यह समता ही वास्तव में ‘योग’ कहलाती है।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Steadfast in yoga, O Arjuna, perform your duties abandoning attachment, remaining even-minded in success and failure. Such equanimity is called yoga.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Yoga is far deeper than posture alone — it is inner steadiness that refuses to swing wildly between arrogance in triumph and bitterness in setback.</p>
+                        <p><strong>Daily Application:</strong> When praised today, stay humble; when criticized or delayed, breathe slowly and learn calmly without losing heart.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-2-48">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-2-48" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 7. BG 3.19 -->
+                <article id="bg-3-19" class="wisdom-card reveal" data-topic="karma">
+                    <div class="wisdom-card-header">
+                        <h3>7. Unattached Duty</h3>
+                        <span class="wisdom-topic">Karma Yoga</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">तस्मादसक्तः सततं कार्यं कर्म समाचर।<br>असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः॥</p>
+                        <p class="translit-line">Tasmād asaktaḥ satataṁ kāryaṁ karma samācara |<br>Asakto hy ācaran karma param āpnoti pūruṣaḥ ||</p>
+                        <footer>— Chapter 3, Verse 19</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">इसलिए तुम आसक्ति से रहित होकर निरन्तर अपना कर्तव्य-कर्म भली-भाँति करते रहो, क्योंकि अनासक्त भाव से कर्म करने वाला मनुष्य परम पद को प्राप्त होता है।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Therefore, always perform your rightful work steadily without selfish attachment; by acting unattached, a person attains the Supreme.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Spiritual growth happens right inside everyday responsibilities when done diligently, honestly, and free from grasping pride.</p>
+                        <p><strong>Daily Application:</strong> Finish one ordinary task today — cleaning, helping family, or meeting a deadline — cleanly and without expecting applause.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-3-19">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-3-19" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 8. BG 3.30 -->
+                <article id="bg-3-30" class="wisdom-card reveal" data-topic="karma bhakti">
+                    <div class="wisdom-card-header">
+                        <h3>8. Offering Every Action to Krishna</h3>
+                        <span class="wisdom-topic">Karma &amp; Bhakti</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा।<br>निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः॥</p>
+                        <p class="translit-line">Mayi sarvāṇi karmāṇi sannyasyādhyātma-cetasā |<br>Nirāśīr nirmamo bhūtvā yudhyasva vigata-jvaraḥ ||</p>
+                        <footer>— Chapter 3, Verse 30</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">अध्यात्म-चेतना के साथ अपने सभी कर्म मुझे अर्पण करके, आशा और ममत्व (अहंकार) से मुक्त होकर तथा संताप छोड़कर अपना कर्तव्य निभाओ।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Dedicating all actions unto Me with a spiritually focused mind, free from craving and possessiveness, act calmly without inner fever.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Offering our work to God cools the “fever” (<em>vigata-jvara</em>) of anxiety, rivalry, and restlessness that drains our energy.</p>
+                        <p><strong>Daily Application:</strong> Begin your morning softly saying, “May my work today be an offering,” and notice how much calmer your efforts feel.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-3-30">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-3-30" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 9. BG 4.7 -->
+                <article id="bg-4-7" class="wisdom-card reveal" data-topic="dharma">
+                    <div class="wisdom-card-header">
+                        <h3>9. The Promise of Divine Advent</h3>
+                        <span class="wisdom-topic">Dharma</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।<br>अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥</p>
+                        <p class="translit-line">Yadā yadā hi dharmasya glānir bhavati bhārata |<br>Abhyutthānam adharmasya tadātmānaṁ sṛjāmy aham ||</p>
+                        <footer>— Chapter 4, Verse 7</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">हे भारत (अर्जुन)! जब-जब धर्म की हानि होती है और अधर्म बढ़ता है, तब-तब मैं स्वयं को प्रकट करता हूँ।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Whenever righteousness declines and unrighteousness rises, O Arjuna, at that time I manifest Myself.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Creation is never abandoned to darkness. Whenever moral order weakens, divine compassion intervenes to reawaken balance and truth.</p>
+                        <p><strong>Daily Application:</strong> Refuse cynicism when the world seems troubled; stand calmly for honesty and kindness in your own circle.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-4-7">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-4-7" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 10. BG 4.8 -->
+                <article id="bg-4-8" class="wisdom-card reveal" data-topic="dharma">
+                    <div class="wisdom-card-header">
+                        <h3>10. Protecting the Good</h3>
+                        <span class="wisdom-topic">Dharma</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">परित्राणाय साधूनां विनाशाय च दुष्कृताम्।<br>धर्मसंस्थापनार्थाय सम्भवामि युगे युगे॥</p>
+                        <p class="translit-line">Paritrāṇāya sādhūnāṁ vināśāya ca duṣkṛtām |<br>Dharma-saṁsthāpanārthāya sambhavāmi yuge yuge ||</p>
+                        <footer>— Chapter 4, Verse 8</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">सज्जनों की रक्षा करने, दुष्टों के विनाश तथा धर्म की पुनः स्थापना के लिए मैं प्रत्येक युग में अवतार लेता हूँ।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">To protect the virtuous, to remove wickedness, and to re-establish Dharma firmly, I appear age after age.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Dharma — harmony, justice, compassion, and truth — is the very spine of the universe. Its defense is always accompanied by protection of the gentle.</p>
+                        <p><strong>Daily Application:</strong> Be a steady shelter for someone vulnerable today — speak fairly and refuse to join in cruelty or gossip.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-4-8">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-4-8" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 11. BG 4.38 -->
+                <article id="bg-4-38" class="wisdom-card reveal" data-topic="jnana">
+                    <div class="wisdom-card-header">
+                        <h3>11. The Purifying Light of Wisdom</h3>
+                        <span class="wisdom-topic">Jnana Yoga</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">न हि ज्ञानेन सदृशं पवित्रमिह विद्यते।<br>तत्स्वयं योगसंसिद्धः कालेनात्मनि विन्दति॥</p>
+                        <p class="translit-line">Na hi jñānena sadṛśaṁ pavitram iha vidyate |<br>Tat svayaṁ yoga-saṁsiddhaḥ kālenātmani vindati ||</p>
+                        <footer>— Chapter 4, Verse 38</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">इस संसार में ज्ञान के समान पवित्र करने वाला कुछ भी नहीं है। योग में परिपक्व हुआ मनुष्य समय के साथ स्वयं अपने हृदय में उस ज्ञान को पा लेता है।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">In this world, nothing is as purifying as true knowledge. One who becomes steady through yoga discovers this wisdom within oneself in due time.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Spiritual wisdom is not mere memorization; it is clear insight that cleanses misunderstanding and ripens patiently inside a sincere heart.</p>
+                        <p><strong>Daily Application:</strong> Read something uplifting daily, reflect slowly, and be patient with your own spiritual growth.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-4-38">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-4-38" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 12. BG 5.18 -->
+                <article id="bg-5-18" class="wisdom-card reveal" data-topic="equality jnana">
+                    <div class="wisdom-card-header">
+                        <h3>12. Equal Vision Toward All Beings</h3>
+                        <span class="wisdom-topic">Equality &amp; Compassion</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि।<br>शुनि चैव श्वपाके च पण्डिताः समदर्शिनः॥</p>
+                        <p class="translit-line">Vidyā-vinaya-sampanne brāhmaṇe gavi hastini |<br>Śuni caiva śvapāke ca paṇḍitāḥ sama-darśinaḥ ||</p>
+                        <footer>— Chapter 5, Verse 18</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">सच्चे ज्ञानी जन विद्या और विनय से युक्त ब्राह्मण, गाय, हाथी, कुत्ते और समाज द्वारा उपेक्षित व्यक्ति — सभी को समान दृष्टि से देखते हैं।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">The truly wise look with an equal eye upon a learned and humble Brahmin, a cow, an elephant, a dog, and an outcaste alike.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Real wisdom erases arrogance and prejudice because it recognizes the same sacred life shining inside every creature regardless of status or species.</p>
+                        <p><strong>Daily Application:</strong> Treat everyone you encounter today — from elders to strangers, helpers, and animals — with genuine courtesy and respect.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-5-18">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-5-18" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 13. BG 6.5 -->
+                <article id="bg-6-5" class="wisdom-card reveal" data-topic="jnana">
+                    <div class="wisdom-card-header">
+                        <h3>13. The Mind as Friend or Enemy</h3>
+                        <span class="wisdom-topic">Controlling the Mind</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।<br>आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥</p>
+                        <p class="translit-line">Uddhared ātmanātmānaṁ nātmānam avasādayet |<br>Ātmaiva hy ātmano bandhur ātmaiva ripur ātmanaḥ ||</p>
+                        <footer>— Chapter 6, Verse 5</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">मनुष्य को अपने द्वारा स्वयं का उद्धार करना चाहिए, अपने मन को निराशा में नहीं गिराना चाहिए। यह मन ही मनुष्य का सच्चा मित्र है और यही शत्रु भी।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Lift yourself by your own self; never degrade yourself. For the mind alone is one’s friend, and the mind alone is one’s enemy.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> A disciplined, encouraged mind guides us upward steadily; an unchecked, self-critical mind undermines our peace even in comfort.</p>
+                        <p><strong>Daily Application:</strong> Notice harsh self-talk gently and replace despair with one constructive, loving next step.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-6-5">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-6-5" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 14. BG 6.26 -->
+                <article id="bg-6-26" class="wisdom-card reveal" data-topic="jnana">
+                    <div class="wisdom-card-header">
+                        <h3>14. Gently Guiding the Wandering Mind</h3>
+                        <span class="wisdom-topic">Controlling the Mind</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्।<br>ततस्ततो नियम्यैतदात्मन्येव वशं नयेत्॥</p>
+                        <p class="translit-line">Yato yato niścarati manaś cañcalam asthiram |<br>Tatas tato niyamyaitad ātmany eva vaśaṁ nayet ||</p>
+                        <footer>— Chapter 6, Verse 26</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">यह चंचल और अस्थिर मन जहाँ-जहाँ भटककर जाए, वहाँ-वहाँ से उसे रोककर धीरे-धीरे फिर से अपनी आत्मा के वश में ले आना चाहिए।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Wherever the restless and unsteady mind wanders away, gently restrain it from there and bring it back under the care of the Self.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Meditation does not demand forcing thoughts away with anger. Krishna prescribes quiet repetition: notice the wandering, smile patiently, and guide the mind home again.</p>
+                        <p><strong>Daily Application:</strong> Whether praying, chanting Naam Jaap, or working, softly return your attention whenever distractions pull it away.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-6-26">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-6-26" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 15. BG 6.32 -->
+                <article id="bg-6-32" class="wisdom-card reveal" data-topic="equality">
+                    <div class="wisdom-card-header">
+                        <h3>15. Feeling Others’ Joy and Sorrow</h3>
+                        <span class="wisdom-topic">Equality &amp; Compassion</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन।<br>सुखं वा यदि वा दुःखं स योगी परमो मतः॥</p>
+                        <p class="translit-line">Ātmaupamyena sarvatra samaṁ paśyati yo ’rjuna |<br>Sukhaṁ vā yadi vā duḥkhaṁ sa yogī paramo mataḥ ||</p>
+                        <footer>— Chapter 6, Verse 32</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">हे अर्जुन! जो मनुष्य सबके सुख और दुःख को अपने ही सुख और दुःख के समान देखता है, वही सर्वश्रेष्ठ योगी माना जाता है।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">He who sees the joy and sorrow of all beings everywhere as his own, O Arjuna — I consider him the highest yogi.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Compassion is the highest measure of spiritual attainment. Empathy turns spiritual theory into living gentleness.</p>
+                        <p><strong>Daily Application:</strong> Before speaking sharply, ask quietly: “Would these words hurt me if someone spoke them to my own heart?”</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-6-32">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-6-32" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 16. BG 6.35 -->
+                <article id="bg-6-35" class="wisdom-card reveal" data-topic="jnana">
+                    <div class="wisdom-card-header">
+                        <h3>16. Practice and Detachment</h3>
+                        <span class="wisdom-topic">Controlling the Mind</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">असंशयं महाबाहो मनो दुर्निग्रहं चलम्।<br>अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते॥</p>
+                        <p class="translit-line">Asaṁśayaṁ mahā-bāho mano durnigrahaṁ calam |<br>Abhyāsena tu kaunteya vairāgyeṇa ca gṛhyate ||</p>
+                        <footer>— Chapter 6, Verse 35</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">हे महाबाहो! इसमें कोई संदेह नहीं कि मन बड़ा चंचल और कठिनता से वश में होने वाला है; किन्तु हे कुन्तीपुत्र, निरन्तर अभ्यास और वैराग्य के द्वारा यह वश में किया जा सकता है।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Undoubtedly, O mighty-armed Arjuna, the mind is restless and hard to control; yet by steady practice (abhyasa) and detachment (vairagya), it can be mastered.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Krishna validates Arjuna’s honesty instead of shaming him. Patience, repeated good habits, and loosening unnecessary cravings gradually bring stillness.</p>
+                        <p><strong>Daily Application:</strong> Keep one small peaceful habit daily — even five quiet minutes — and let consistency do the gentle work.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-6-35">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-6-35" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 17. BG 9.22 -->
+                <article id="bg-9-22" class="wisdom-card reveal" data-topic="bhakti">
+                    <div class="wisdom-card-header">
+                        <h3>17. Krishna’s Promise of Care</h3>
+                        <span class="wisdom-topic">Bhakti Yoga</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।<br>तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥</p>
+                        <p class="translit-line">Ananyāś cintayanto māṁ ye janāḥ paryupāsate |<br>Teṣāṁ nityābhiyuktānāṁ yoga-kṣemaṁ vahāmy aham ||</p>
+                        <footer>— Chapter 9, Verse 22</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">जो भक्त अनन्य भाव से मेरा चिन्तन और उपासना करते हैं, सदैव मुझसे जुड़े रहते हैं, उनके योग (अप्राप्त की प्राप्ति) और क्षेम (प्राप्त की रक्षा) का भार मैं स्वयं वहन करता हूँ।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">To those who constantly worship Me with undivided devotion, I personally carry what they lack (yoga) and protect what they hold (kshema).</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> One of the warmest promises in all scripture — reassuring anxious hearts that God cares tenderly for those who trust him.</p>
+                        <p><strong>Daily Application:</strong> Do your honest share diligently, then exhale the exhausting illusion that you must carry the whole future alone.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-9-22">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-9-22" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 18. BG 9.26 -->
+                <article id="bg-9-26" class="wisdom-card reveal" data-topic="bhakti">
+                    <div class="wisdom-card-header">
+                        <h3>18. A Leaf, a Flower, a Little Water</h3>
+                        <span class="wisdom-topic">Bhakti Yoga</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।<br>तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः॥</p>
+                        <p class="translit-line">Patraṁ puṣpaṁ phalaṁ toyaṁ yo me bhaktyā prayacchati |<br>Tad ahaṁ bhakty-upahṛtam aśnāmi prayatātmanaḥ ||</p>
+                        <footer>— Chapter 9, Verse 26</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">जो कोई भक्त प्रेम और भक्ति से मुझे एक पत्ता, एक फूल, एक फल या थोड़ा जल अर्पण करता है, शुद्ध मन से की गई उस भेंट को मैं प्रेमपूर्वक स्वीकार करता हूँ।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Whoever offers Me with devotion a leaf, a flower, a fruit, or water — I lovingly accept that offering of love from a pure-hearted devotee.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Just as Krishna treasured Sudama’s humble flattened rice, devotion asks for sincerity, never wealth or spectacle.</p>
+                        <p><strong>Daily Application:</strong> Keep your prayers simple and honest. A sincere thank-you from a clean heart outweighs elaborate displays.</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-9-26">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-9-26" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 19. BG 9.34 -->
+                <article id="bg-9-34" class="wisdom-card reveal" data-topic="bhakti">
+                    <div class="wisdom-card-header">
+                        <h3>19. Loving Remembrance</h3>
+                        <span class="wisdom-topic">Bhakti Yoga</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु।<br>मामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः॥</p>
+                        <p class="translit-line">Man-manā bhava mad-bhakto mad-yājī māṁ namaskuru |<br>Mām evaiṣyasi yuktvaivam ātmānaṁ mat-parāyaṇaḥ ||</p>
+                        <footer>— Chapter 9, Verse 34</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">मुझमें मन लगाओ, मेरे भक्त बनो, मेरी पूजा करो और मुझे नमस्कार करो। इस प्रकार मुझमें चित्त स्थिर करके तुम अवश्य ही मुझे प्राप्त करोगे।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Fix your mind on Me, be devoted to Me, offer your actions to Me, and bow humbly before Me. Thus steadfastly united, you shall come to Me.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Devotion weaves together thought, affection, action, and humility so our whole life leans gently toward the Divine.</p>
+                        <p><strong>Daily Application:</strong> Pause once or twice amidst busy tasks simply to bow inwardly and remember “Radhe Radhe” or “Krishna.”</p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-9-34">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-9-34" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <!-- 20. BG 18.66 -->
+                <article id="bg-18-66" class="wisdom-card reveal" data-topic="bhakti equality">
+                    <div class="wisdom-card-header">
+                        <h3>20. The Ultimate Surrender</h3>
+                        <span class="wisdom-topic">Surrender to Krishna</span>
+                    </div>
+                    <blockquote class="saying-box">
+                        <p class="sanskrit-verse">सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।<br>अहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥</p>
+                        <p class="translit-line">Sarva-dharmān parityajya mām ekaṁ śaraṇaṁ vraja |<br>Ahaṁ tvāṁ sarva-pāpebhyo mokṣayiṣyāmi mā śucaḥ ||</p>
+                        <footer>— Chapter 18, Verse 66</footer>
+                    </blockquote>
+                    <div class="meaning-grid">
+                        <div class="meaning-col">
+                            <span class="meaning-label">Hindi Meaning</span>
+                            <p data-field="hindi">सभी सांसारिक निर्भरताओं का अभिमान छोड़कर केवल मेरी शरण में आ जाओ। मैं तुम्हें समस्त पापों और बंधनों से मुक्त कर दूँगा; शोक मत करो।</p>
+                        </div>
+                        <div class="meaning-col">
+                            <span class="meaning-label">English Meaning</span>
+                            <p data-field="english">Setting aside all anxious reliance on rigid self-effort alone, take refuge in Me alone. I shall free you from all sorrowful bondage; do not grieve.</p>
+                        </div>
+                    </div>
+                    <div class="teaching-notes">
+                        <p><strong>Teaching:</strong> Known as the <em>Charama Shloka</em>, this crowning assurance of the Gita invites us to lay down crushing guilt and fear at Krishna’s feet. True surrender is trusting God’s mercy after doing our sincere best.</p>
+                        <p><strong>Daily Application:</strong> Tonight, before sleeping, release lingering regrets and worries gently in prayer — ending the day with the reassuring words: <em>“Mā śucaḥ — do not grieve.”</em></p>
+                    </div>
+                    <div class="card-footer-actions">
+                        <button type="button" class="btn-small" data-copy-shloka="bg-18-66">Copy Shloka</button>
+                        <button type="button" class="btn-small" data-save-shloka="bg-18-66" aria-pressed="false">☆ Save Shloka</button>
+                    </div>
+                </article>
+
+                <div class="gita-image-container reveal">
+                    <div class="temple-frame">
+                        <img src="assets/images/krishna-arjuna-gita.jpg" alt="Lord Krishna as the charioteer of Arjuna on the battlefield of Kurukshetra" loading="lazy">
+                    </div>
+                    <p class="caption">The dialogue on the battlefield laid the foundation for eternal Dharma.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daily Devotional Reflections (Clearly distinguished from Gita scripture) -->
+        <section class="content-section alt-bg reveal" aria-labelledby="sayings-reflections-heading">
+            <div class="container-narrow">
+                <div class="section-heading">
+                    <span class="section-kicker">Quiet Thoughts</span>
+                    <h2 id="sayings-reflections-heading">Daily Devotional Reflections</h2>
+                </div>
+                <div id="daily-reflection-widget" class="reflection-panel">
+                    <div class="panel-header">
+                        <p class="panel-note">Note: These are original devotional reflections inspired by Vrindavan teachings — distinct from the Bhagavad Gita verses above.</p>
+                    </div>
+                    <div class="reflection-body">
+                        <p class="reflection-quote">“When the mind grows noisy with worry, pause and breathe gently in the remembrance of Kanha Ji.”</p>
+                        <span class="reflection-theme">Devotional Reflection · Stillness</span>
+                    </div>
+                    <div class="panel-controls">
+                        <button type="button" class="btn-small" data-action="next-reflection">Next Reflection</button>
+                        <button type="button" class="btn-small" data-action="copy-reflection">Copy Reflection</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-mantra">॥ ॐ नमो भगवते वासुदेवाय ॥</p>
+        <p class="footer-blessing">“May the timeless wisdom of the Bhagavad Gita illuminate your thoughts and calm every step of your journey.”</p>
+        <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="leelas.html">Divine Leelas</a></li>
+            <li><a href="radha-krishna.html">Radha Krishna</a></li>
+            <li><a href="sayings.html">Wisdom &amp; Sayings</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+        <div class="footer-credit">
+            <p>With love by Aakarsh, RADHE RADHE</p>
+            <p class="footer-subcredit">Historical paintings sourced from public-domain museum collections (Wikimedia Commons).</p>
+        </div>
+    </footer>
+
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top">↑</button>
+    <script src="script.js"></script>
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

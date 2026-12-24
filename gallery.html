@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shri Krishna: Devotional Art Gallery</title>
+    <meta name="description" content="A curated gallery of traditional Indian paintings of Shri Krishna — Bal Krishna, Yashoda, Radha Rani, flute, cows, Govardhan, Kaliya Daman, Arjuna, Vishwaroop, Dwarka, and Vrindavan.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <p class="header-invocation">॥ श्री कृष्णाय नमः ॥</p>
+        <h1>Devotional Art Gallery</h1>
+        <p class="site-tagline">Traditional Indian paintings and sacred glimpses of Vrindavan, Gokul, Kurukshetra, and Dwarka.</p>
+        <div class="nav-wrapper">
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+            <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="leelas.html">Divine Leelas</a></li>
+                    <li><a href="radha-krishna.html">Radha Krishna</a></li>
+                    <li><a href="sayings.html">Wisdom &amp; Sayings</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="tanpura-toggle" class="audio-btn" aria-pressed="false" title="Toggle gentle ambient tanpura drone">
+                <span class="audio-dot" aria-hidden="true"></span>
+                <span class="audio-label">Tanpura</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="page-intro-banner">
+        <p class="sanskrit-banner">॥ दर्शनम् ॥</p>
+        <p>Select any painting below to open a quiet, enlarged view. Use arrow keys or the side buttons to move gracefully through the gallery.</p>
+    </div>
+
+    <main id="main-content">
+        <section class="content-section">
+            <div class="container">
+                <div class="filter-bar" data-filter-group="gallery" role="group" aria-label="Filter gallery by theme">
+                    <button type="button" class="filter-btn active" data-filter="all">All Paintings</button>
+                    <button type="button" class="filter-btn" data-filter="childhood">Childhood in Gokul</button>
+                    <button type="button" class="filter-btn" data-filter="vrindavan">Vrindavan &amp; Leelas</button>
+                    <button type="button" class="filter-btn" data-filter="radha">Radha-Krishna</button>
+                    <button type="button" class="filter-btn" data-filter="epic">Gita &amp; Dwarka</button>
+                </div>
+
+                <div class="image-grid">
+                    <!-- 1. Bal Krishna -->
+                    <figure class="gallery-card" data-category="childhood">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/janmashtami-birth.jpg"
+                            data-lightbox-title="Bal Krishna — Birth of the Divine Child"
+                            data-lightbox-desc="Raja Ravi Varma (1890): Devaki and Vasudeva gaze with reverence upon newborn Bal Krishna in the midnight prison cell of Mathura.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/janmashtami-birth.jpg" alt="Bal Krishna at birth painted by Raja Ravi Varma" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Bal Krishna</h3>
+                                <p>Birth of Krishna, Raja Ravi Varma (1890)</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- 2. Makhan Chor -->
+                    <figure class="gallery-card" data-category="childhood">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/makhan-chor-bronze.jpg"
+                            data-lightbox-title="Makhan Chor — The Butter Thief"
+                            data-lightbox-desc="Classical Vijayanagar bronze (c. 1450 CE, Ashmolean Museum): joyous young Krishna dancing with a lump of fresh butter in his hand.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/makhan-chor-bronze.jpg" alt="Classical bronze sculpture of Krishna the Butter Thief (Makhan Chor)" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Makhan Chor</h3>
+                                <p>Classical Vijayanagar bronze, c. 1450 CE</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- 3. Krishna with Yashoda Maiya -->
+                    <figure class="gallery-card" data-category="childhood">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/yashoda-krishna.jpg"
+                            data-lightbox-title="Krishna with Yashoda Maiya"
+                            data-lightbox-desc="Raja Ravi Varma: Mother Yashoda cradles little Kanha with boundless maternal warmth in the peaceful home of Gokul.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/yashoda-krishna.jpg" alt="Raja Ravi Varma painting of Yashoda with Krishna" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Krishna with Yashoda Maiya</h3>
+                                <p>Raja Ravi Varma oil painting</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- 4. Krishna with Radha Rani -->
+                    <figure class="gallery-card" data-category="radha vrindavan">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/radha-krishna-ravi.jpg"
+                            data-lightbox-title="Shri Radha Rani and Shri Krishna"
+                            data-lightbox-desc="Radha Madhavam (Raja Ravi Varma): the timeless union of devotion and divine grace in the serene setting of Braj.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/radha-krishna-ravi.jpg" alt="Radha Madhavam painting of Radha and Krishna" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Krishna with Radha Rani</h3>
+                                <p>Radha Madhavam, Raja Ravi Varma</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- 5. Krishna playing the flute -->
+                    <figure class="gallery-card" data-category="vrindavan">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/krishna-flute-gopis.jpg"
+                            data-lightbox-title="Shri Krishna Playing the Flute"
+                            data-lightbox-desc="Pahari miniature painting (Guler/Kangra region, c. 1790–1800): Krishna’s flute enchants the cows, gopis, and lotus ponds of Vrindavan.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/krishna-flute-gopis.jpg" alt="Pahari painting of Krishna playing the flute with cows and gopis" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Krishna Playing the Flute</h3>
+                                <p>Pahari miniature, c. 1790–1800</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- 6. Krishna with cows in Vrindavan -->
+                    <figure class="gallery-card" data-category="vrindavan childhood">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/krishna-cows-vrindavan.jpg"
+                            data-lightbox-title="Krishna with Cows in Vrindavan"
+                            data-lightbox-desc="Devotional painting depicting young Gopala walking peacefully among garlanded white cows beside the golden-hour Yamuna beneath blossoming Kadamba trees.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/krishna-cows-vrindavan.jpg" alt="Young Krishna walking with white cows in Vrindavan" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Krishna with Cows in Vrindavan</h3>
+                                <p>Traditional Braj devotional painting</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- 7. Govardhan Dharan -->
+                    <figure class="gallery-card" data-category="vrindavan">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/govardhan-dharan.jpg"
+                            data-lightbox-title="Govardhan Dharan"
+                            data-lightbox-desc="Shri Krishna effortlessly holds Govardhan Hill aloft to shelter the villagers and cows of Braj during Indra’s seven-day tempest.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/govardhan-dharan.jpg" alt="Shri Krishna lifting Govardhan Hill to shelter villagers" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Govardhan Dharan</h3>
+                                <p>Traditional oil painting</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- 8. Kaliya Daman -->
+                    <figure class="gallery-card" data-category="vrindavan">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/kaliya-daman.jpg"
+                            data-lightbox-title="Kaliya Daman"
+                            data-lightbox-desc="17th-century Rajasthani miniature painting showing young Krishna subduing and dancing atop the serpent Kaliya in the Yamuna.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/kaliya-daman.jpg" alt="Historic miniature painting of Krishna dancing on Kaliya" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Kaliya Daman</h3>
+                                <p>Bundi/Kota miniature, c. 1640</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- 9. Krishna and Arjuna -->
+                    <figure class="gallery-card" data-category="epic">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/krishna-arjuna-gita.jpg"
+                            data-lightbox-title="Krishna and Arjuna at Kurukshetra"
+                            data-lightbox-desc="The timeless dialogue on the chariot where Parthasarathi imparts the wisdom of the Bhagavad Gita to his hesitant friend and disciple.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/krishna-arjuna-gita.jpg" alt="Dialogue between Krishna and Arjuna at Kurukshetra" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Krishna and Arjuna</h3>
+                                <p>Bhagavad Gita at Kurukshetra</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- 10. Krishna's Vishwaroop -->
+                    <figure class="gallery-card" data-category="epic">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/vishwaroop-darshan.jpg"
+                            data-lightbox-title="Krishna’s Vishwaroop Darshan"
+                            data-lightbox-desc="Historic gouache and gold painting (Brooklyn Museum) depicting the boundless cosmic form revealed by Shri Krishna in Chapter 11 of the Gita.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/vishwaroop-darshan.jpg" alt="Painting of Vishvarupa, the cosmic form of Krishna" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Vishwaroop Darshan</h3>
+                                <p>Brooklyn Museum collection</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- 11. Krishna in Dwarka -->
+                    <figure class="gallery-card" data-category="epic">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/dwarkadhish-temple.jpg"
+                            data-lightbox-title="Dwarkadhish Temple, Dwarka"
+                            data-lightbox-desc="The revered Jagat Mandir of Dwarka on Gujarat’s sacred coast, honouring Shri Krishna as the sovereign Lord of golden Dwarka.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/dwarkadhish-temple.jpg" alt="Dwarkadhish Temple in Dwarka, Gujarat" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Dwarka — The Golden City</h3>
+                                <p>Shri Dwarkadhish Temple</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- 12. Beautiful Vrindavan scenery -->
+                    <figure class="gallery-card" data-category="vrindavan">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/vrindavan-ghat.jpg"
+                            data-lightbox-title="Vrindavan — Keshi Ghat &amp; Yamuna"
+                            data-lightbox-desc="Tranquil sandstone steps and timeless temple spires gazing across the quiet waters of the Yamuna river in Vrindavan.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/vrindavan-ghat.jpg" alt="Keshi Ghat overlooking the Yamuna River in Vrindavan" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Vrindavan Scenery</h3>
+                                <p>Keshi Ghat along the Yamuna</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <!-- Additional Curated Museum Works -->
+                    <figure class="gallery-card" data-category="radha vrindavan">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/radha-krishna-kadamba.jpg"
+                            data-lightbox-title="Radha-Krishna with Ashtasakhi"
+                            data-lightbox-desc="Late 19th-century lithograph depicting Radha and Krishna amidst their eight beloved companions beneath a blossoming Kadamba tree.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/radha-krishna-kadamba.jpg" alt="Radha Krishna with Ashtasakhi" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Ashtasakhi in Vrindavan</h3>
+                                <p>19th-century lithograph</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <figure class="gallery-card" data-category="vrindavan radha">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/rasa-leela.jpg"
+                            data-lightbox-title="Rasa Leela"
+                            data-lightbox-desc="19th-century Jaipur miniature portraying the joyful circular dance of Krishna and the gopis on Sharad Purnima.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/rasa-leela.jpg" alt="Rasa Leela Jaipur miniature" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Rasa Leela</h3>
+                                <p>Jaipur school, 19th century</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <figure class="gallery-card" data-category="epic">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/krishna-sudama.jpg"
+                            data-lightbox-title="Krishna Welcoming Sudama"
+                            data-lightbox-desc="The timeless image of unbroken friendship as royal Krishna honours his humble childhood companion in Dwarka.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/krishna-sudama.jpg" alt="Krishna and Sudama painting" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Krishna &amp; Sudama</h3>
+                                <p>Eternal friendship in Dwarka</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+
+                    <figure class="gallery-card" data-category="epic">
+                        <button type="button" class="gallery-trigger"
+                            data-lightbox-src="assets/images/krishna-draupadi.jpg"
+                            data-lightbox-title="Draupadi’s Prayer Answered"
+                            data-lightbox-desc="Raja Ravi Varma painting reflecting the moment of absolute surrender when Krishna protected Draupadi’s dignity.">
+                            <div class="gallery-img-wrap">
+                                <img src="assets/images/krishna-draupadi.jpg" alt="Draupadi Vastraharan by Raja Ravi Varma" loading="lazy">
+                            </div>
+                            <figcaption class="gallery-caption">
+                                <h3>Protection of Draupadi</h3>
+                                <p>Raja Ravi Varma</p>
+                            </figcaption>
+                        </button>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-mantra">॥ राधे राधे ॥</p>
+        <p class="footer-blessing">“May every sacred image bring quiet joy and remembrance to your heart.”</p>
+        <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="leelas.html">Divine Leelas</a></li>
+            <li><a href="radha-krishna.html">Radha Krishna</a></li>
+            <li><a href="sayings.html">Wisdom &amp; Sayings</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+        <div class="footer-credit">
+            <p>With love by Aakarsh, RADHE RADHE</p>
+            <p class="footer-subcredit">Historical paintings sourced from public-domain museum collections (Wikimedia Commons).</p>
+        </div>
+    </footer>
+
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top">↑</button>
+    <script src="script.js"></script>
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
